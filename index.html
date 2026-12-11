@@ -1,1 +1,233 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ange Tanon — Développeur freelance senior Java, Spring Boot & Fullstack. 10 ans d'expérience. Backend, Tech Lead, GenAI. Orion Tech Consulting.">
+  <meta name="theme-color" content="#000000">
+  <title>Ange Tanon — Développeur freelance Java & Fullstack | Orion Tech Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: { accent: '#60a5fa' }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #000; color: #f4f4f4; }
+    .section-num { letter-spacing: 0.1em; font-weight: 500; font-size: 0.75rem; color: #a1a1aa; }
+    .project-card { transition: border-color 0.2s, background 0.2s; }
+    .project-card:hover { border-color: #3f3f46; background: #0a0a0a; }
+    a { transition: color 0.15s; }
+    a:hover { color: #60a5fa; }
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-white text-black px-3 py-1 z-50">Aller au contenu</a>
+
+  <header class="sticky top-0 z-40 border-b border-zinc-900 bg-black/80 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 font-semibold tracking-tight">
+        <span class="w-8 h-8 rounded-md bg-white text-black flex items-center justify-center text-sm font-bold">AT</span>
+        <span>ORION TECH <span class="text-zinc-400 font-normal">CONSULTING</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="#services" class="hover:text-white">Services</a>
+        <a href="#experiences" class="hover:text-white">Expériences</a>
+        <a href="#profil" class="hover:text-white">Profil</a>
+        <a href="#contact" class="px-4 py-2 rounded-full border border-zinc-700 hover:border-white hover:text-white text-xs tracking-wider">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="max-w-5xl mx-auto px-6 pt-24 pb-20">
+      <p class="section-num mb-6">DISPONIBLE · FREELANCE REMOTE / HYBRIDE</p>
+      <h1 class="text-5xl md:text-7xl font-semibold tracking-tight leading-[1.05] mb-8">
+        Freelance<br>développeur Java<br>& Fullstack senior
+      </h1>
+      <p class="text-xl md:text-2xl text-zinc-300 max-w-2xl leading-relaxed mb-10">
+        10 ans d'expérience. Je conçois, développe et fais évoluer des applications métier exigeantes — Backend Java, Spring Boot, Fullstack et leadership technique.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="px-6 py-3 bg-white text-black rounded-full font-medium hover:bg-zinc-200">Échanger sur un projet</a>
+        <a href="#experiences" class="px-6 py-3 border border-zinc-700 rounded-full font-medium hover:border-white">Voir les expériences ↓</a>
+      </div>
+      <div class="mt-12 flex flex-wrap gap-x-8 gap-y-2 text-sm text-zinc-500">
+        <span>France (hybride hors Alsace)</span>
+        <span>Luxembourg · Suisse</span>
+        <span>Remote international (EN)</span>
+      </div>
+    </section>
+
+    <section id="services" class="border-t border-zinc-900 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <p class="section-num mb-4">001 · SERVICES</p>
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">Un renfort technique,<br>là où vous en avez besoin.</h2>
+        <div class="grid md:grid-cols-2 gap-px bg-zinc-900 border border-zinc-900 rounded-2xl overflow-hidden">
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">01</span><span class="text-2xl">⌘</span></div>
+            <h3 class="text-xl font-medium mb-2">Développement Java Backend</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Services métier, API, traitements batch et intégrations. Conception et évolution de backends robustes avec Java et Spring.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>Java</span><span>Spring Boot</span><span>REST</span><span>SQL</span></div>
+          </div>
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">02</span><span class="text-2xl">▤</span></div>
+            <h3 class="text-xl font-medium mb-2">Tech Lead & conception</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Conception technique, choix d'architecture, découpage des sujets, revues de code et accompagnement des développeurs.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>Architecture</span><span>Microservices</span><span>Code review</span></div>
+          </div>
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">03</span><span class="text-2xl">⧉</span></div>
+            <h3 class="text-xl font-medium mb-2">Fullstack Java</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Développement de fonctionnalités de bout en bout, du modèle et des API jusqu'aux interfaces web.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>Angular</span><span>Vue.js</span><span>TypeScript</span></div>
+          </div>
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">04</span><span class="text-2xl">↗</span></div>
+            <h3 class="text-xl font-medium mb-2">Évolution & reprise applicative</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Comprendre un existant, corriger les points de fragilité, moderniser progressivement et préparer les prochaines versions.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>Maintenance</span><span>Refactoring</span><span>Migration</span></div>
+          </div>
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">05</span><span class="text-2xl">✳</span></div>
+            <h3 class="text-xl font-medium mb-2">Intégration GenAI</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Exploration et intégration de fonctionnalités autour des LLM, du RAG documentaire et des agents connectés via MCP.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>LLM</span><span>RAG</span><span>LangChain4j</span><span>MCP</span></div>
+          </div>
+          <div class="bg-black p-8">
+            <div class="flex items-start justify-between mb-4"><span class="text-zinc-500 text-sm">06</span><span class="text-2xl">◎</span></div>
+            <h3 class="text-xl font-medium mb-2">Industrialisation & qualité</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Fiabilisation des livraisons, intégration continue, conteneurisation, tests et amélioration des pratiques d'équipe.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-500"><span>Docker</span><span>Kubernetes</span><span>CI/CD</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences" class="border-t border-zinc-900 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <p class="section-num mb-4">002 · EXPÉRIENCES CLIENTS</p>
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-4">Des projets réels.<br>Des contextes variés.</h2>
+        <p class="text-zinc-400 mb-12 max-w-2xl">Une sélection de missions menées dans l'assurance, la santé, le transport, l'aéronautique, l'énergie, les médias et le foncier.</p>
+        <div class="space-y-px">
+          <article class="project-card border border-zinc-900 rounded-xl p-6 md:p-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-4 mb-3">
+              <div><span class="text-xs text-zinc-500 tracking-wider">01 / ASSURANCE</span> <span class="text-xs text-zinc-600">· MAI 2023 — JUIN 2026</span></div>
+              <span class="text-xs px-2 py-1 border border-zinc-800 rounded">BACKEND SENIOR</span>
+            </div>
+            <h3 class="text-xl font-medium mb-2">AGIPI · AXA</h3>
+            <p class="text-zinc-400 text-sm mb-4">Évolution de services d'assurance-vie et d'épargne : microservices, échanges partenaires sécurisés, simulation fiscale des retraits et intégrations asynchrones.</p>
+            <ul class="text-sm text-zinc-500 space-y-1 mb-4 list-disc list-inside">
+              <li>Conception et développement de services backend</li>
+              <li>API REST / GraphQL et flux Kafka / RabbitMQ</li>
+              <li>Revues de code et automatisation des livraisons</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-600"><span>Java 17</span><span>Spring Boot</span><span>Kafka</span><span>RabbitMQ</span><span>GraphQL</span><span>Vue.js</span><span>Jenkins</span></div>
+          </article>
+          <article class="project-card border border-zinc-900 rounded-xl p-6 md:p-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-4 mb-3">
+              <div><span class="text-xs text-zinc-500 tracking-wider">02 / MOBILITÉ</span> <span class="text-xs text-zinc-600">· JANV. — AVR. 2023</span></div>
+              <span class="text-xs px-2 py-1 border border-zinc-800 rounded">BACKEND / FULLSTACK</span>
+            </div>
+            <h3 class="text-xl font-medium mb-2">NAM · Modalis</h3>
+            <p class="text-zinc-400 text-sm mb-4">Plateforme de mobilité régionale : services distribués, échanges événementiels entre opérateurs et personnalisation du SSO.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-600"><span>Java 17</span><span>Vert.x</span><span>Kafka</span><span>Keycloak</span><span>Angular</span><span>Azure</span><span>Kubernetes</span></div>
+          </article>
+          <article class="project-card border border-zinc-900 rounded-xl p-6 md:p-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-4 mb-3">
+              <div><span class="text-xs text-zinc-500 tracking-wider">03 / ASSURANCE</span> <span class="text-xs text-zinc-600">· OCT. — DÉC. 2022</span></div>
+              <span class="text-xs px-2 py-1 border border-zinc-800 rounded">FRONTEND SENIOR</span>
+            </div>
+            <h3 class="text-xl font-medium mb-2">SADA · Revalo</h3>
+            <p class="text-zinc-400 text-sm mb-4">Application de gestion de la négociation et de la revalorisation des contrats entre assureur et courtiers.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-600"><span>Angular 15</span><span>TypeScript</span><span>NgRx</span><span>RxJS</span></div>
+          </article>
+          <article class="project-card border border-zinc-900 rounded-xl p-6 md:p-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-4 mb-3">
+              <div><span class="text-xs text-zinc-500 tracking-wider">04 / SANTÉ</span> <span class="text-xs text-zinc-600">· AOÛT 2021 — SEPT. 2022</span></div>
+              <span class="text-xs px-2 py-1 border border-zinc-800 rounded">BACKEND / LEAD TECHNIQUE</span>
+            </div>
+            <h3 class="text-xl font-medium mb-2">CIEM · Radiociem</h3>
+            <p class="text-zinc-400 text-sm mb-4">Modernisation d'une application de laboratoire. Migration WebSphere vers Spring + Vue.js et HFSQL vers PostgreSQL.</p>
+            <div class="flex flex-wrap gap-2 text-xs text-zinc-600"><span>Java 11</span><span>Spring</span><span>Vue.js</span><span>PostgreSQL</span><span>Keycloak</span><span>Docker</span></div>
+          </article>
+          <p class="text-center text-zinc-600 text-sm pt-4">… et 6 autres missions documentées (Essenciem, Mediciem, SPHEREA, TOTAL, Canal+, EPELFI).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="profil" class="border-t border-zinc-900 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <p class="section-num mb-4">003 · PROFIL & MÉTHODE</p>
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-8">Un développeur impliqué<br>dans le produit, pas seulement le code.</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+          <div class="space-y-6 text-zinc-300 leading-relaxed">
+            <p>Je suis Ange Tanon, ingénieur logiciel senior avec 10 ans d'expérience dans la conception et l'évolution d'applications métier.</p>
+            <p>J'interviens en renfort d'une équipe ou sur un périmètre défini. Je commence par comprendre le contexte fonctionnel et technique, puis je privilégie des solutions lisibles, testables et adaptées à l'existant.</p>
+            <p>Mon parcours couvre des environnements exigeants : assurance, santé, mobilité, aéronautique, énergie et médias.</p>
+          </div>
+          <div class="space-y-6">
+            <div class="flex gap-4"><span class="text-zinc-500 font-medium">01</span><span>Comprendre avant de construire</span></div>
+            <div class="flex gap-4"><span class="text-zinc-500 font-medium">02</span><span>Privilégier la simplicité technique</span></div>
+            <div class="flex gap-4"><span class="text-zinc-500 font-medium">03</span><span>Partager les décisions et la qualité</span></div>
+            <div class="mt-8 pt-8 border-t border-zinc-900 text-sm text-zinc-500">
+              Stack principal : Java · Spring Boot · Angular · Vue.js · Kafka · PostgreSQL · Docker · LLM · RAG · MCP
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="peaa" class="border-t border-zinc-900 py-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <p class="section-num mb-4">004 · PROJET IA</p>
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-8">Le logiciel d'entreprise<br>rencontre l'IA.</h2>
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <p class="text-zinc-300 leading-relaxed mb-6">Je développe également PE2A / PEAA, une initiative autour des assistants IA d'entreprise, du RAG documentaire et des agents connectés aux outils via MCP. Une continuité de mon travail sur l'intégration logicielle et les systèmes métier gouvernés.</p>
+            <a href="https://pe2a.orion-tech-consulting.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-accent hover:underline">Découvrir PE2A <span>↗</span></a>
+          </div>
+          <div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 flex items-center justify-center min-h-[200px] text-zinc-600 text-sm">
+            Schéma d'architecture PEAA
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="border-t border-zinc-900 py-20">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <p class="section-num mb-4">005 · CONTACT</p>
+        <h2 class="text-3xl md:text-5xl font-semibold tracking-tight mb-6">Vous avez un projet<br>ou un besoin de renfort ?</h2>
+        <p class="text-zinc-400 max-w-xl mx-auto mb-10">Décrivez-moi votre contexte, le périmètre et les compétences recherchées. Nous pourrons vérifier ensemble si mon profil correspond à votre besoin.</p>
+        <a href="mailto:contact@orion-tech-consulting.com?subject=Échange%20sur%20une%20mission%20IT" class="inline-block px-8 py-4 bg-white text-black rounded-full font-medium text-lg hover:bg-zinc-200">
+          contact@orion-tech-consulting.com ↗
+        </a>
+        <p class="mt-8 text-sm text-zinc-500">France (hybride hors Alsace) · Luxembourg · Suisse<br>Allemagne & international : remote en anglais</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-zinc-900 py-10">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-zinc-500">
+      <div class="flex items-center gap-3">
+        <span class="w-6 h-6 rounded bg-white text-black flex items-center justify-center text-xs font-bold">AT</span>
+        <span>ORION TECH CONSULTING</span>
+      </div>
+      <div>© 2026 · Développement logiciel · Java · Fullstack · GenAI</div>
+      <div class="flex gap-6">
+        <a href="https://orion-tech-consulting.com" class="hover:text-white">Site corporate</a>
+        <a href="https://pe2a.orion-tech-consulting.com" class="hover:text-white">PE2A</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
